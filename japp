@@ -1,0 +1,87 @@
+package bob;
+
+import java.util.Scanner;
+public class Bob {
+ 
+  
+    public static void main(String[] args) {
+       Scanner input= new Scanner(System.in);
+      
+        int plats = 0;
+        for (int i = 0; i < 100; i++) {
+            int  tärning = (int)(Math.random()*6 + 1);
+            System.out.println("du slog en " +tärning);
+            plats = plats + tärning;
+               
+             
+           if (plats <= 100) {
+                
+                System.out.println("du är på plats " + plats);
+                if (plats == 2) {
+                    System.out.println("här händer +2");
+                    plats++;
+                    plats++;
+                    System.out.println("du är på plats " + plats);
+                   
+                }
+                else if (plats == 77) {
+                    System.out.println("här är det -7");
+                    plats--; plats--; plats--;
+                    plats--; plats--; plats--; plats--;
+                    System.out.println("du är på plats " + plats);  
+                }
+                else if (plats == 7) {
+                    System.out.println("här är det -1");
+                    plats--;
+                    System.out.println("du är på plats " + plats); 
+                } 
+                else if (plats == 15) {
+                    System.out.println("här är det +1");
+                    plats++;
+                    System.out.println("du är på plats " + plats);
+                } 
+                else if (plats == 28) {
+                    System.out.println("här är det +3");
+                    plats++;plats++;plats++;
+                    System.out.println("du är på plats " + plats);
+                } 
+                else if (plats == 41) {
+                    System.out.println("här är det -10");
+                    plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                    System.out.println("du är på plats " + plats);
+                } 
+                else if (plats == 59) {
+                    System.out.println("här är det +5");
+                    plats++;plats++;plats++;plats++;plats++;
+                    System.out.println("du är på plats " + plats);
+                } 
+                else if (plats == 64) {
+                    System.out.println("här är det -7");
+                    plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                    System.out.println("du är på plats " + plats);
+                } 
+                else if (plats == 82) {
+                    System.out.println("här är det +11");
+                    plats++;plats++;plats++;plats++;plats++;plats++;plats++;plats++;plats++;plats++;plats++;
+                    System.out.println("du är på plats " + plats);
+                }
+                else if (plats == 99) {
+                     System.out.println("här är det -40");
+                        plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                        plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                        plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                        plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;plats--;
+                    System.out.println("du är på plats " + plats);
+                }
+                     
+            }
+           else if (plats >= 100) {
+               break;
+            }
+        }
+        System.out.println("du vann ");
+        
+       
+    }
+    
+}
